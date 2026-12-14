@@ -42,6 +42,12 @@ That is the default look. You can stop here if that is all you want.
 
 ## 2. Make it look like mine
 
+This is how it looks, in two terminals with two random pictures:
+
+![fastfetch with a random picture in two terminals](screenshot.png)
+
+The shell prompt and terminal colors in the screenshot are my own theme and are not part of this setup.
+
 You need the fish shell, a terminal that can show images (I use kitty), a Nerd Font for the icons, and [rembg](https://github.com/danielgatis/rembg) to remove backgrounds.
 
 Arch Linux:
