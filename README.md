@@ -1,4 +1,4 @@
-# fetch-pics
+# fastfetch-random-pics
 
 A random picture in [fastfetch](https://github.com/fastfetch-cli/fastfetch) every time you open a terminal, plus a script that removes picture backgrounds and adds them for you.
 
@@ -64,8 +64,8 @@ On Ubuntu, also install a font from [nerdfonts.com](https://www.nerdfonts.com/fo
 Download and install. This replaces your fastfetch config and `fastfetch` fish function, so existing ones are saved first as `.bak`. Run these in **fish** (type `fish`):
 
 ```sh
-git clone https://github.com/TakuzaHQ/fetch-pics.git
-cd fetch-pics
+git clone https://github.com/TakuzaHQ/fastfetch-random-pics.git
+cd fastfetch-random-pics
 mkdir -p ~/.config/fastfetch/images ~/.config/fastfetch/ascii ~/.config/fish/functions ~/bin
 cp --backup=simple --suffix=.bak config.jsonc ~/.config/fastfetch/
 cp --backup=simple --suffix=.bak ascii/arch.txt ~/.config/fastfetch/ascii/
